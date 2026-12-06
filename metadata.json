@@ -1,0 +1,6 @@
+{
+  "name": "Enjoy",
+  "description": "Social app for Stories, Reels, Videos, Live Watch Parties, and Messaging.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
